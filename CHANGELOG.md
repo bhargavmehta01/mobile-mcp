@@ -1,3 +1,6 @@
+## Unreleased
+* Feat: Taps, swipes, typing, button presses, `mobile_open_url` and `mobile_launch_app` wait for the screen to settle and report what changed: nothing, new content, a new screen, a dialog, or a scroll, plus what received the touch, the typed field's value and a short diff of elements. Turn it off with `feedback: false` or `MOBILEMCP_ACTION_FEEDBACK=0` ([#450](https://github.com/mobile-next/mobile-mcp/issues/450))
+
 ## [1.0.22](https://github.com/mobile-next/mobile-mcp/releases/tag/1.0.22) (2026-12-10)
 * Feat: `mobile_fill_text` replaces the focused text field's text, or clears it with `""` ([#587](https://github.com/mobile-next/mobile-mcp/pull/587)), thanks to [@opfrags](https://github.com/opfrags)
 * Feat: a wrapping package can set the server and package name with `MOBILEMCP_SERVER_NAME` and `MOBILEMCP_PACKAGE_NAME` ([#596](https://github.com/mobile-next/mobile-mcp/pull/596))
