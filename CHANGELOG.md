@@ -1,3 +1,6 @@
+## Unreleased
+* Feat: Lease local devices with `mobile_lease_device`, `mobile_renew_lease`, `mobile_release_lease` and `mobile_list_leases`, so several agents on one machine can share its devices without driving the same one. A lease handle works as the `device` of every tool, and devices nobody leased work as before
+
 ## [1.0.25](https://github.com/mobile-next/mobile-mcp/releases/tag/1.0.25) (2026-12-30)
 * Chore: Upgrade `mobilewright` to 1.6.0, which brings mobilecli 1.0.32 ([#634](https://github.com/mobile-next/mobile-mcp/pull/634), [#660](https://github.com/mobile-next/mobile-mcp/pull/660))
 * Fix: iOS `mobile_type_keys` no longer crashes the agent on text that contains `%` ([GHSA-28xg-p2fw-5rh8](https://github.com/mobile-next/mobilecli/security/advisories/GHSA-28xg-p2fw-5rh8)), thanks to [@a1573595](https://github.com/a1573595)
