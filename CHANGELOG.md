@@ -1,5 +1,5 @@
 ## Unreleased
-* Feat: Lease local devices with `mobile_lease_device`, `mobile_renew_lease`, `mobile_release_lease` and `mobile_list_leases`, so several agents on one machine can share its devices without driving the same one. A lease handle works as the `device` of every tool, and devices nobody leased work as before
+* Feat: Lease local devices with `mobile_lease_device`, `mobile_renew_lease`, `mobile_release_lease` and `mobile_list_leases`, so several agents on one machine can share its devices without driving the same one. A lease handle works as the `device` of every tool, and devices nobody leased work as before ([#536](https://github.com/mobile-next/mobile-mcp/pull/536))
 
 ## [1.0.22](https://github.com/mobile-next/mobile-mcp/releases/tag/1.0.22) (2026-12-10)
 * Feat: `mobile_fill_text` replaces the focused text field's text, or clears it with `""` ([#587](https://github.com/mobile-next/mobile-mcp/pull/587)), thanks to [@opfrags](https://github.com/opfrags)
